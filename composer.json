@@ -1,5 +1,5 @@
 {
-    "name": "swx/geocoder",
+    "name": "qfz9527/geocoder",
     "type": "library",
     "description": "国内省市区镇经纬度反查",
     "keywords": [
@@ -23,7 +23,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Swx\\BankCard\\": "src/"
+            "Swx\\Geocoder\\": "src/"
         }
     }
 }
