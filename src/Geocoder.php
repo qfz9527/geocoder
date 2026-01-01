@@ -126,7 +126,7 @@ class Geocoder {
                 break;
             }
         }
-        if (!isset($area_code)) {
+        if (!$status) {
             $this->error = '区域查询失败';
             return false;
         }
